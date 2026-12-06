@@ -1,0 +1,20 @@
+{
+  "name": "infi_exceptools",
+  "package": "infi.exceptools",
+  "version": "1.0.0",
+  "title": "مكتبة infi_exceptools — مكتبة infi للغة APL للغة APL",
+  "description": "مكتبة infi للغة APL. كلمات عربية للغة APL تلف حزمة infi.",
+  "entry": "infi_exceptools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "infi.exceptools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "infi_exceptools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-infi_exceptools"
+}
