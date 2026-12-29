@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة infi_exceptools للغة APL
 
 مكتبة infi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `infi`.
